@@ -1,0 +1,21 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #17283b; background: #f1f5f9; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 780px; margin: 0 auto; padding: 48px 20px; }
+header { margin-bottom: 28px; }
+.eyebrow { color: #17655b; font-size: .8rem; font-weight: 700; letter-spacing: .13em; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); margin: 8px 0; letter-spacing: -.05em; }
+h2 { margin: 0 0 8px; }
+p { line-height: 1.6; }
+.panel { background: white; border: 1px solid #d7e0e8; border-radius: 16px; padding: 24px; margin-bottom: 20px; }
+form, label { display: grid; gap: 8px; }
+form { gap: 18px; }
+label { font-weight: 600; }
+input, textarea, button { font: inherit; border-radius: 8px; }
+input, textarea { width: 100%; padding: 10px 12px; border: 1px solid #aab9c7; }
+textarea { min-height: 76px; resize: vertical; }
+button { justify-self: start; border: 0; background: #17655b; color: white; padding: 11px 20px; cursor: pointer; }
+button:disabled { opacity: .7; cursor: wait; }
+:focus-visible { outline: 3px solid #3078c9; outline-offset: 2px; }
+.score { font-size: 2rem; font-weight: 700; color: #17655b; margin: 0; }
+li { margin: 8px 0; line-height: 1.5; }
